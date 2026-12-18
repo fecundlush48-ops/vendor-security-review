@@ -1,0 +1,5 @@
+# Vendor Security Questionnaire
+- Docs the vendor hold a current SOC 2 Type II or ISO 27001 certification?
+- Is customer data encrypted in transit (TLS 1.2+) and at rest (AES-256)?
+- Does the platform support SAML SSO and role-based access control (RBAC)?
+- What is the guaranted SLA for notifying our IT team after a security incident?
